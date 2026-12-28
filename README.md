@@ -17,6 +17,8 @@ npm run docs:dev
 
 `npm run docs:build` writes the finished site to `.vitepress/dist`. `npm run docs:preview` serves that build so you can check it.
 
+The published manual is at [https://crownfox.github.io/peach-docs/](https://crownfox.github.io/peach-docs/). A GitHub Action builds and deploys that site on every push to `main`.
+
 ## Screenshots
 
 The pages load screenshots from `public/images/`. Finished screenshots are supplied in `../DevShare/docs-images/`. To use one, copy it into `public/images/` under the same file name.
