@@ -1,0 +1,33 @@
+:root {
+  --vp-c-bg: #1a1714;
+  --vp-c-bg-alt: #14110f;
+  --vp-c-bg-elv: #26211c;
+  --vp-c-bg-soft: #221c18;
+  --vp-c-divider: #3d342c;
+  --vp-c-gutter: #3d342c;
+  --vp-c-text-1: #f6f1ea;
+  --vp-c-text-2: #b3a69a;
+  --vp-c-text-3: #8a7b70;
+  --vp-c-brand-1: #e8946a;
+  --vp-c-brand-2: #f0a882;
+  --vp-c-brand-3: #c46b4a;
+  --vp-c-brand-soft: rgba(232, 148, 106, 0.16);
+  --vp-button-brand-bg: #e8946a;
+  --vp-button-brand-hover-bg: #f0a882;
+  --vp-button-brand-active-bg: #c46b4a;
+  --vp-button-brand-text: #2a130c;
+  --vp-home-hero-name-color: #e8946a;
+}
+
+.dark {
+  --vp-c-bg: #1a1714;
+  --vp-c-bg-alt: #14110f;
+  --vp-c-bg-elv: #26211c;
+  --vp-c-bg-soft: #221c18;
+}
+
+.vp-doc img {
+  border: 1px solid #3d342c;
+  border-radius: 8px;
+  background: #120f0d;
+}
